@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>7 Wonders</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🌍 7 Wonders</h1>
+  <nav class="navbar">
+  <ul >
+    <li><a href="index.html ">home</a></li>
+    <li><a href="about.html">about</a></li>
+    <li><a href="contact.html">contact us</a></li>
+    <div class="nav-icons"> 
+    <button id="modeBtn">🌙</button>
+  </div >
+  </ul>
+  
+
+ </nav>
+</header>
+
+
+
+
+<div class="grid">
+
+  <div class="card">
+    <img src="src/great-wall.jpg" alt="Great Wall">
+    <button class="readBtn">Read More</button>
+  </div>
+
+  <div class="card">
+    <img src="src/chichen-itza.jpg" alt="Chichen Itza">
+    <button class="readBtn">Read More</button>
+  </div>
+
+  <div class="card">
+    <img src="src/machu-picchu.jpg" alt="Machu Picchu">
+    <button class="readBtn">Read More</button>
+  </div>
+
+  <div class="card">
+    <img src="src/petra.jpg" alt="Petra">
+    <button class="readBtn">Read More</button>
+  </div>
+
+  <div class="card">
+    <img src="src/redeemer.jpg" alt="Christ the Redeemer">
+    <button class="readBtn">Read More</button>
+  </div>
+
+  <div class="card">
+    <img src="src/colosseum.jpg" alt="Colosseum">
+    <button class="readBtn">Read More</button>
+  </div>
+
+  <div class="card">
+    <img src="src/tajmahal.jpg" alt="Taj Mahal">
+    <button class="readBtn">Read More</button>
+    
+  </div>
+
+</div>
+
+<!-- Modal -->
+<div id="modal" class="modal">
+  <div class="modal-box">
+    <span id="closeBtn">&times;</span>
+
+    <div class="modal-img-container">
+      <img id="modalImg">
+      <div class="img-name" id="imgName"></div>
+    </div>
+
+    <p id="modalDesc"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
